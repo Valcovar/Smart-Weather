@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Forecast App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="title">🌤️ Smart Weather Forecast</h1>
+
+    <!-- Search Section -->
+    <div class="search">
+      <input 
+        type="text" 
+        id="cityInput" 
+        placeholder="🔍 Search for a city..."
+        class="input-box"
+      />
+      <button id="searchBtn" class="btn search-btn">Search</button>
+      <button id="locBtn" class="btn loc-btn">📍 Use Location</button>
+    </div>
+
+    <!-- Current Weather Section -->
+    <div class="weather-card">
+      <h2 class="city">--</h2>
+      <p class="temp big-temp">--°C</p>
+      <p class="desc">---</p>
+      <p class="details"></p>
+    </div>
+
+    <!-- Forecast Section -->
+    <div class="forecast">
+      <h3>📅 5-Day Forecast</h3>
+      <div id="forecastContainer" class="forecast-box"></div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+Weather Forecast App
+
+A simple and modern weather application that allows users to check the
+current weather and 5-day forecast for any city. It also supports
+current location weather using geolocation.
+
+Features
+
+-   Search weather by city name
+-   Fetch weather based on current location
+-   Display temperature, humidity, wind speed
+-   5-Day weather forecast
+-   Weather icons based on conditions
+-   Built using HTML, CSS, JavaScript
+-   Powered by OpenWeather API
+
+Project Structure
+
+weather-app/
+
+    index.html       - Main UI
+    style.css        - Styling for the app
+    script.js        - Weather fetch logic
+    config.js        - API Key file
+
+Setup & Installation
+
+1.  Clone the repository:
+
+        git clone https://github.com/your-username/weather-app.git
+        cd weather-app
+
+2.  Add your OpenWeather API Key inside config.js:
+
+        const API_KEY = "YOUR_OPENWEATHER_API_KEY";
+
+Run the App
+
+1.  Right-click index.html
+2.  Click “Open with Live Server”
+
+OR run:
+
+       npx live-server
+
+Usage
+
+1.  Enter a city name and click “Search”
+2.  OR click “Current Location”
+3.  View city, temperature, humidity, wind, and 5-day forecast.
+
+Technologies Used
+
+-   HTML5
+-   CSS3
+-   JavaScript
+-   OpenWeather API
+
+
